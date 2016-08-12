@@ -12,22 +12,21 @@ Implementar una sistema multiplataforma que muestre la temperatura, presion atmo
 2. los datos registrados por las mediciones de los sensores estaran almacenados en una base de datos mysql.
 
 ## Requerimientos funcionales
-
-    el usuario podra hacer uso del aplicativo desde cualquier punto.
-    al acceder al sistema el usuario podra visualizar la temperatura
-    el usuario al seleccionar uno de las temperaturas podra entrar en detalle para poder visualizar la temperatura, presion atmosferica, presion del mar, altitud, calidad del aire.
+   * el usuario podrá hacer uso del aplicativo desde cualquier punto.
+   * al acceder al sistema el usuario podrá visualizar la temperatura
+   * el usuario al seleccionar uno de las temperaturas podrá entrar en detalle para poder visualizar la temperatura, presión atmosférica, presión del mar, altitud, calidad del aire.
 
 ## Compatibilidad:
-el aplicativo sera un sistema multiplataforma.
-el usuario podra hacer uso del sistema desde una pc o desde su dispositivo movil
-## Requerimientos no funcionales
+   * el aplicativo sera un sistema multiplataforma.
+   * el usuario podrá hacer uso del sistema desde una pc o desde su dispositivo móvil
 
-    El dispositivo debe tener conexión a internet para visualizar la información de la aplicación.
-    el harware de raspberry tiene que estar conenctado a internet para poder alimentar la base de datos
-    
+## Requerimientos no funcionales
+  * El dispositivo debe tener conexión a Internet para visualizar la información de la aplicación.
+  * el hardware de raspberry tiene que estar conectado a Internet para poder alimentar la base de datos
 
 ## Plataforma
 el sistema desarrollado sera multiplaraforma.
+
 ## lenguaje de programación
  * el sistema se implementara en el IDE intel XDK con los lenguajes de programación php y javascript.
  * se hara uso de script en python.
